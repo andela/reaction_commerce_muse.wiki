@@ -2,13 +2,13 @@
 
 ## Git naming conventions and best practices
 ### Branch Naming
- {story type}-{2-3 word summary}-{pivotal tracker id}
+ {story type}/{pivotal tracker id}/{2-3 word summary}
 1. story-type - Indicates the context of the branch and should be one of:
-* ft == Feature
-* bg == Bug
-* ch == Chore
+* Feature
+* Bug
+* Chore
 2. story-summary - Short 2-3 words summary about what the branch contains
-e.g ft-sort-filter-145751729
+e.g feature/#145751729/sort-filter
 ### PR Naming
 [STORY_ID] Story description
 e.g #145751729 Implement sorting and filtering of search results
